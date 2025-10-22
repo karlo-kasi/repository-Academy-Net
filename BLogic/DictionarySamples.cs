@@ -1,0 +1,48 @@
+﻿using StartAcademy8.DataModels;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace StartAcademy8.BLogic
+{
+    public class DictionarySamples
+    {
+        public void MyFirstDictionary()
+        {
+            Dictionary<string, int> valuePairs = [];
+
+            valuePairs.Add("Giada", 30);
+            valuePairs.Add("CLaudio", 51);
+
+            if (valuePairs.Count > 0)
+            {
+                if (valuePairs.ContainsKey("CLaudio"))
+                    Console.WriteLine("CLaudio è presenta in Aula");
+
+            }
+
+            foreach (KeyValuePair<string, int> pair in valuePairs)
+                Console.WriteLine($"NOme: {pair.Key} - Età: {pair.Value}");
+
+            
+            SortedDictionary<string, int> valuePairsSorted = [];
+            valuePairsSorted.Add("Giada", 33);
+            valuePairsSorted.Add("Sigismondo", 24);
+            valuePairsSorted.Add("Eloisia", 51);
+            valuePairsSorted.Add("Bernardo", 19);
+
+            valuePairsSorted["Sigismondo"] = 74;
+            foreach (KeyValuePair<string, int> pair in valuePairsSorted)
+                Console.WriteLine($"NOme: {pair.Key} - Età: {pair.Value}");
+
+            valuePairsSorted.Remove("Giada");
+
+            Dictionary<int, Car> valuePairs1 = [];
+
+            valuePairs1.Add(27, new Car { Enrollment="hjkhh",Model="Aston Martin"});
+
+        }
+    }
+}
